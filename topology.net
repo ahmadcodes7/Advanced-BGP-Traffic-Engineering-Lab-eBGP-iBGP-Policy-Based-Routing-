@@ -1,0 +1,413 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        idlepc = 0x60796504
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R7 f1/1
+        f1/1 = R6 f1/1
+        slot2 = PA-2FE-TX
+        f2/0 = R8 f1/1
+        x = 901.386868352
+        y = 40.8994949366
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        idlepc = 0x60796504
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f2/0
+        f1/1 = R5 f2/0
+        x = -348.071067812
+        y = 68.313708499
+        z = 1.0
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/0
+        f1/1 = R3 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R4 f1/0
+        x = -749.0
+        y = 75.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/0
+        f1/1 = R5 f1/0
+        x = -348.0
+        y = -253.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/1
+        f1/1 = R5 f1/1
+        x = -349.0
+        y = -103.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        idlepc = 0x60796504
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/1
+        f1/1 = R3 f1/1
+        slot2 = PA-2FE-TX
+        f2/0 = R4 f1/1
+        f2/1 = R6 f1/0
+        slot3 = PA-2FE-TX
+        f3/0 = R7 f1/0
+        f3/1 = R8 f1/0
+        x = 52.7939392393
+        y = -108.828427124
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f2/1
+        f1/1 = R9 f1/1
+        x = 435.386868352
+        y = -262.100505063
+        z = 1.0
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f3/0
+        f1/1 = R9 f1/0
+        x = 435.386868352
+        y = -96.1005050634
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f3/1
+        f1/1 = R9 f2/0
+        x = 438.386868352
+        y = 54.8994949366
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 0.707106781187
+    m22 = 0.707106781187
+    width = 4000
+    height = 2000
+    [[NOTE 1]]
+        text = "--------------->"
+        x = -357.79603128
+        y = 167.129509039
+        font = "MS Shell Dlg 2,9,-1,5,75,0,0,0,0,0"
+        rotate = 180
+        color = "#ff0000"
+    [[NOTE 2]]
+        text = "--------------->"
+        x = -397.394011027
+        y = -162.181240867
+        font = "MS Shell Dlg 2,9,-1,5,75,0,0,0,0,0"
+        rotate = 180
+        color = "#ff0000"
+    [[NOTE 3]]
+        text = "--------------->"
+        x = 622.253967444
+        y = -191.67871555
+        font = "MS Shell Dlg 2,9,-1,5,75,0,0,0,0,0"
+        color = "#ff0000"
+    [[NOTE 4]]
+        text = "--------------->"
+        x = 697.20728625
+        y = 67.1223663641
+        font = "MS Shell Dlg 2,9,-1,5,75,0,0,0,0,0"
+        rotate = 180
+        color = "#ff0000"
+    [[NOTE 5]]
+        text = "--------------->"
+        x = 632.153462381
+        y = 132.37720036
+        font = "MS Shell Dlg 2,9,-1,5,75,0,0,0,0,0"
+        color = "#ff0000"
+    [[NOTE 6]]
+        text = "--------------->"
+        x = -493.560533268
+        y = -71.0685424949
+        font = "MS Shell Dlg 2,9,-1,5,75,0,0,0,0,0"
+        color = "#ff0000"
+    [[NOTE 7]]
+        text = "EIGRP 100"
+        x = 29.6984848098
+        y = 102.879725677
+        color = "#5555ff"
+    [[NOTE 8]]
+        text = "200.0.11.0/24"
+        x = 642.052957317
+        y = 92.183332908
+    [[NOTE 9]]
+        text = "200.0.10.0/24"
+        x = 593.969696196
+        y = -60.3507217014
+    [[NOTE 10]]
+        text = "200.0.9.0/24"
+        x = 649.124025129
+        y = -145.002525317
+    [[NOTE 11]]
+        text = "200.0.8.0/24"
+        x = 219.203102168
+        y = 15.0046173579
+    [[NOTE 12]]
+        text = "200.0.7.0/24"
+        x = 209.303607231
+        y = -110.659379566
+    [[NOTE 13]]
+        text = "200.0.6.0/24"
+        x = 196.57568517
+        y = -208.039105243
+    [[NOTE 14]]
+        text = "200.0.5.0/24"
+        x = -181.019335984
+        y = 14.1934341759
+    [[NOTE 15]]
+        text = "200.0.4.0/24"
+        x = -224.859956417
+        y = -112.884776311
+    [[NOTE 16]]
+        text = "200.0.3.0/24"
+        x = -219.203102168
+        y = -222.992424049
+    [[NOTE 17]]
+        text = "200.0.2.0/24"
+        x = -569.928065636
+        y = 116.619841047
+    [[NOTE 18]]
+        text = "200.0.1.0/24"
+        x = -496.388960393
+        y = -7.62994231493
+    [[NOTE 19]]
+        text = "200.0.0.0/24"
+        x = -586.898628384
+        y = -131.879725677
+    [[NOTE 20]]
+        text = "ASN-112"
+        x = 53.7401153702
+        y = -342.597546471
+    [[NOTE 21]]
+        text = "ASN-114"
+        x = 953.179941039
+        y = -52.6837661841
+    [[NOTE 22]]
+        text = "192.168.11.0/24"
+        x = 929.138310479
+        y = 94.3944443027
+    [[NOTE 23]]
+        text = "RTO"
+        x = -391.737156777
+        y = 114.193434176
+    [[NOTE 24]]
+        text = "TI"
+        x = -384.666088965
+        y = -90.8675323681
+    [[NOTE 25]]
+        text = "101.0.0.0/8\n111.0.0.0/8"
+        x = -865.498700172
+        y = 76.0096679919
+    [[NOTE 26]]
+        text = "ETO"
+        x = -403.050865277
+        y = -243.602597104
+    [[NOTE 27]]
+        text = "TI"
+        x = 697.20728625
+        y = 39.2401153701
+    [[NOTE 28]]
+        text = "ETO"
+        x = 615.182899632
+        y = -168.649278299
+    [[NOTE 29]]
+        text = "ETO BACKUP"
+        x = 627.910821694
+        y = 71.7670273048
+    [[NOTE 30]]
+        text = "190.1.0.0/16"
+        x = 24.0416305603
+        y = -177.134559673
+    [[NOTE 31]]
+        text = "ASN-113"
+        x = -827.314933988
+        y = -56.9264068712
+    [[NOTE 32]]
+        text = "f2/0"
+        x = -48.9817263038
+        y = 22.2089506874
+        interface = R9 f2/0
+    [[NOTE 33]]
+        text = "f1/0"
+        x = -67.375931138
+        y = -26.2821943474
+        interface = R9 f1/0
+    [[NOTE 34]]
+        text = "f1/1"
+        x = -44.5344560084
+        y = -55.8045926406
+        interface = R9 f1/1
+    [[NOTE 35]]
+        text = "f1/1"
+        x = 72.9817263038
+        y = 20.7910493126
+        interface = R8 f1/1
+    [[NOTE 36]]
+        text = "f1/0"
+        x = -51.1278574636
+        y = -4.8635889757
+        interface = R8 f1/0
+    [[NOTE 37]]
+        text = "f1/0"
+        x = -3.54492297737
+        y = 38.2624907249
+        interface = R3 f1/0
+    [[NOTE 38]]
+        text = "f1/1"
+        x = 72.9977526897
+        y = 21.5759955545
+        interface = R3 f1/1
+    [[NOTE 39]]
+        text = "f1/0"
+        x = 2.03826820991
+        y = 47.3253068009
+        interface = R2 f1/0
+    [[NOTE 40]]
+        text = "f1/1"
+        x = 68.4701197343
+        y = 40.4897432658
+        interface = R2 f1/1
+    [[NOTE 41]]
+        text = "f1/1"
+        x = 90.5865535377
+        y = -12.6749186186
+        interface = R1 f1/1
+    [[NOTE 42]]
+        text = "f1/0"
+        x = 65.7294987431
+        y = -62.7222764205
+        interface = R1 f1/0
+    [[NOTE 43]]
+        text = "f2/0"
+        x = 72.9611293975
+        y = 20.2370089972
+        interface = R1 f2/0
+    [[NOTE 44]]
+        text = "f1/1"
+        x = 85.375931138
+        y = 3.28219434743
+        interface = R7 f1/1
+    [[NOTE 45]]
+        text = "f1/0"
+        x = -50.0
+        y = 19.0
+        interface = R7 f1/0
+    [[NOTE 46]]
+        text = "f1/1"
+        x = 79.5344560084
+        y = 21.8045926406
+        interface = R6 f1/1
+    [[NOTE 47]]
+        text = "f1/0"
+        x = -0.0720172431375
+        y = 44.4998150097
+        interface = R6 f1/0
+    [[NOTE 48]]
+        text = "f3/1"
+        x = 68.1278574636
+        y = 66.8635889757
+        interface = R5 f3/1
+    [[NOTE 49]]
+        text = "f3/0"
+        x = 73.0
+        y = 22.0
+        interface = R5 f3/0
+    [[NOTE 50]]
+        text = "f2/1"
+        x = 70.2141528669
+        y = -37.2571743226
+        interface = R5 f2/1
+    [[NOTE 51]]
+        text = "f1/1"
+        x = -63.9977526897
+        y = 16.4240044455
+        interface = R5 f1/1
+    [[NOTE 52]]
+        text = "f1/0"
+        x = -63.8548960452
+        y = -30.5902483291
+        interface = R5 f1/0
+    [[NOTE 53]]
+        text = "f2/0"
+        x = -37.4096286721
+        y = 60.3955253584
+        interface = R5 f2/0
+    [[NOTE 54]]
+        text = "f1/1"
+        x = 67.4096286721
+        y = 1.6044746416
+        interface = R4 f1/1
+    [[NOTE 55]]
+        text = "f1/0"
+        x = -55.9611293975
+        y = 22.7629910028
+        interface = R4 f1/0
+    [[SHAPE 1]]
+        type = rectangle
+        x = -883.0
+        y = -19.0
+        width = 200.0
+        height = 238.0
+    [[SHAPE 2]]
+        type = rectangle
+        x = 900.386868352
+        y = -24.1005050634
+        width = 200.0
+        height = 238.0
+    [[SHAPE 3]]
+        type = rectangle
+        x = -357.79603128
+        y = -296.159379566
+        width = 855.697618258
+        height = 482.0
